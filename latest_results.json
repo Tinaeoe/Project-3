@@ -1,0 +1,721 @@
+{
+  "inputs": {
+    "operating_years": 20,
+    "project_name": "Longfellow",
+    "cod_date": "2026-09-01",
+    "availability": 0.98,
+    "initial_capacity_mwh": 400,
+    "annual_degradation_rate": 0.005,
+    "revenue_swap_price": 55.0,
+    "merchant_arbitrage_price_per_kw_month": 2.5,
+    "ancillary_price_per_kw_month": 1.0,
+    "capacity_price_per_kw_month": 4.0,
+    "annual_opex": 2000000,
+    "annual_post_cod_capex": 250000,
+    "initial_project_cost": 55000000
+  },
+  "year_axis": [
+    {
+      "operating_year": 1,
+      "calendar_year": 2026,
+      "label": "Op Year 1 (2026)"
+    },
+    {
+      "operating_year": 2,
+      "calendar_year": 2027,
+      "label": "Op Year 2 (2027)"
+    },
+    {
+      "operating_year": 3,
+      "calendar_year": 2028,
+      "label": "Op Year 3 (2028)"
+    },
+    {
+      "operating_year": 4,
+      "calendar_year": 2029,
+      "label": "Op Year 4 (2029)"
+    },
+    {
+      "operating_year": 5,
+      "calendar_year": 2030,
+      "label": "Op Year 5 (2030)"
+    },
+    {
+      "operating_year": 6,
+      "calendar_year": 2031,
+      "label": "Op Year 6 (2031)"
+    },
+    {
+      "operating_year": 7,
+      "calendar_year": 2032,
+      "label": "Op Year 7 (2032)"
+    },
+    {
+      "operating_year": 8,
+      "calendar_year": 2033,
+      "label": "Op Year 8 (2033)"
+    },
+    {
+      "operating_year": 9,
+      "calendar_year": 2034,
+      "label": "Op Year 9 (2034)"
+    },
+    {
+      "operating_year": 10,
+      "calendar_year": 2035,
+      "label": "Op Year 10 (2035)"
+    },
+    {
+      "operating_year": 11,
+      "calendar_year": 2036,
+      "label": "Op Year 11 (2036)"
+    },
+    {
+      "operating_year": 12,
+      "calendar_year": 2037,
+      "label": "Op Year 12 (2037)"
+    },
+    {
+      "operating_year": 13,
+      "calendar_year": 2038,
+      "label": "Op Year 13 (2038)"
+    },
+    {
+      "operating_year": 14,
+      "calendar_year": 2039,
+      "label": "Op Year 14 (2039)"
+    },
+    {
+      "operating_year": 15,
+      "calendar_year": 2040,
+      "label": "Op Year 15 (2040)"
+    },
+    {
+      "operating_year": 16,
+      "calendar_year": 2041,
+      "label": "Op Year 16 (2041)"
+    },
+    {
+      "operating_year": 17,
+      "calendar_year": 2042,
+      "label": "Op Year 17 (2042)"
+    },
+    {
+      "operating_year": 18,
+      "calendar_year": 2043,
+      "label": "Op Year 18 (2043)"
+    },
+    {
+      "operating_year": 19,
+      "calendar_year": 2044,
+      "label": "Op Year 19 (2044)"
+    },
+    {
+      "operating_year": 20,
+      "calendar_year": 2045,
+      "label": "Op Year 20 (2045)"
+    }
+  ],
+  "capacity_schedule": [
+    {
+      "operating_year": 1,
+      "beginning_capacity_mwh": 400.0,
+      "ending_capacity_mwh": 398.0,
+      "average_capacity_mwh": 399.0
+    },
+    {
+      "operating_year": 2,
+      "beginning_capacity_mwh": 398.0,
+      "ending_capacity_mwh": 396.01,
+      "average_capacity_mwh": 397.005
+    },
+    {
+      "operating_year": 3,
+      "beginning_capacity_mwh": 396.01,
+      "ending_capacity_mwh": 394.02995,
+      "average_capacity_mwh": 395.019975
+    },
+    {
+      "operating_year": 4,
+      "beginning_capacity_mwh": 394.02995,
+      "ending_capacity_mwh": 392.05980024999997,
+      "average_capacity_mwh": 393.044875125
+    },
+    {
+      "operating_year": 5,
+      "beginning_capacity_mwh": 392.05980024999997,
+      "ending_capacity_mwh": 390.09950124874996,
+      "average_capacity_mwh": 391.079650749375
+    },
+    {
+      "operating_year": 6,
+      "beginning_capacity_mwh": 390.09950124874996,
+      "ending_capacity_mwh": 388.1490037425062,
+      "average_capacity_mwh": 389.12425249562807
+    },
+    {
+      "operating_year": 7,
+      "beginning_capacity_mwh": 388.1490037425062,
+      "ending_capacity_mwh": 386.2082587237937,
+      "average_capacity_mwh": 387.17863123314993
+    },
+    {
+      "operating_year": 8,
+      "beginning_capacity_mwh": 386.2082587237937,
+      "ending_capacity_mwh": 384.2772174301747,
+      "average_capacity_mwh": 385.2427380769842
+    },
+    {
+      "operating_year": 9,
+      "beginning_capacity_mwh": 384.2772174301747,
+      "ending_capacity_mwh": 382.3558313430238,
+      "average_capacity_mwh": 383.3165243865992
+    },
+    {
+      "operating_year": 10,
+      "beginning_capacity_mwh": 382.3558313430238,
+      "ending_capacity_mwh": 380.4440521863087,
+      "average_capacity_mwh": 381.3999417646662
+    },
+    {
+      "operating_year": 11,
+      "beginning_capacity_mwh": 380.4440521863087,
+      "ending_capacity_mwh": 378.54183192537715,
+      "average_capacity_mwh": 379.49294205584295
+    },
+    {
+      "operating_year": 12,
+      "beginning_capacity_mwh": 378.54183192537715,
+      "ending_capacity_mwh": 376.6491227657503,
+      "average_capacity_mwh": 377.5954773455637
+    },
+    {
+      "operating_year": 13,
+      "beginning_capacity_mwh": 376.6491227657503,
+      "ending_capacity_mwh": 374.76587715192153,
+      "average_capacity_mwh": 375.7074999588359
+    },
+    {
+      "operating_year": 14,
+      "beginning_capacity_mwh": 374.76587715192153,
+      "ending_capacity_mwh": 372.8920477661619,
+      "average_capacity_mwh": 373.8289624590417
+    },
+    {
+      "operating_year": 15,
+      "beginning_capacity_mwh": 372.8920477661619,
+      "ending_capacity_mwh": 371.0275875273311,
+      "average_capacity_mwh": 371.9598176467465
+    },
+    {
+      "operating_year": 16,
+      "beginning_capacity_mwh": 371.0275875273311,
+      "ending_capacity_mwh": 369.17244958969445,
+      "average_capacity_mwh": 370.1000185585128
+    },
+    {
+      "operating_year": 17,
+      "beginning_capacity_mwh": 369.17244958969445,
+      "ending_capacity_mwh": 367.326587341746,
+      "average_capacity_mwh": 368.24951846572026
+    },
+    {
+      "operating_year": 18,
+      "beginning_capacity_mwh": 367.326587341746,
+      "ending_capacity_mwh": 365.4899544050373,
+      "average_capacity_mwh": 366.40827087339164
+    },
+    {
+      "operating_year": 19,
+      "beginning_capacity_mwh": 365.4899544050373,
+      "ending_capacity_mwh": 363.6625046330121,
+      "average_capacity_mwh": 364.57622951902465
+    },
+    {
+      "operating_year": 20,
+      "beginning_capacity_mwh": 363.6625046330121,
+      "ending_capacity_mwh": 361.84419210984703,
+      "average_capacity_mwh": 362.7533483714295
+    }
+  ],
+  "annual_revenues": [
+    {
+      "operating_year": 1,
+      "available_capacity_mwh": 391.02,
+      "simple_kw_equivalent": 97755.0,
+      "merchant_revenue": 2932650.0,
+      "ancillary_revenue": 1173060.0,
+      "capacity_revenue": 4692240.0,
+      "total_revenue": 8797950.0
+    },
+    {
+      "operating_year": 2,
+      "available_capacity_mwh": 389.06489999999997,
+      "simple_kw_equivalent": 97266.22499999999,
+      "merchant_revenue": 2917986.7499999995,
+      "ancillary_revenue": 1167194.7,
+      "capacity_revenue": 4668778.8,
+      "total_revenue": 8753960.25
+    },
+    {
+      "operating_year": 3,
+      "available_capacity_mwh": 387.1195755,
+      "simple_kw_equivalent": 96779.893875,
+      "merchant_revenue": 2903396.81625,
+      "ancillary_revenue": 1161358.7264999999,
+      "capacity_revenue": 4645434.9059999995,
+      "total_revenue": 8710190.44875
+    },
+    {
+      "operating_year": 4,
+      "available_capacity_mwh": 385.1839776225,
+      "simple_kw_equivalent": 96295.994405625,
+      "merchant_revenue": 2888879.8321687495,
+      "ancillary_revenue": 1155551.9328675,
+      "capacity_revenue": 4622207.73147,
+      "total_revenue": 8666639.49650625
+    },
+    {
+      "operating_year": 5,
+      "available_capacity_mwh": 383.2580577343875,
+      "simple_kw_equivalent": 95814.51443359687,
+      "merchant_revenue": 2874435.433007906,
+      "ancillary_revenue": 1149774.1732031624,
+      "capacity_revenue": 4599096.6928126495,
+      "total_revenue": 8623306.299023718
+    },
+    {
+      "operating_year": 6,
+      "available_capacity_mwh": 381.3417674457155,
+      "simple_kw_equivalent": 95335.44186142887,
+      "merchant_revenue": 2860063.2558428664,
+      "ancillary_revenue": 1144025.3023371464,
+      "capacity_revenue": 4576101.209348585,
+      "total_revenue": 8580189.767528597
+    },
+    {
+      "operating_year": 7,
+      "available_capacity_mwh": 379.43505860848694,
+      "simple_kw_equivalent": 94858.76465212174,
+      "merchant_revenue": 2845762.9395636525,
+      "ancillary_revenue": 1138305.1758254608,
+      "capacity_revenue": 4553220.703301843,
+      "total_revenue": 8537288.818690956
+    },
+    {
+      "operating_year": 8,
+      "available_capacity_mwh": 377.5378833154445,
+      "simple_kw_equivalent": 94384.47082886113,
+      "merchant_revenue": 2831534.1248658337,
+      "ancillary_revenue": 1132613.6499463336,
+      "capacity_revenue": 4530454.599785334,
+      "total_revenue": 8494602.374597501
+    },
+    {
+      "operating_year": 9,
+      "available_capacity_mwh": 375.6501938988672,
+      "simple_kw_equivalent": 93912.5484747168,
+      "merchant_revenue": 2817376.454241504,
+      "ancillary_revenue": 1126950.5816966016,
+      "capacity_revenue": 4507802.326786406,
+      "total_revenue": 8452129.362724513
+    },
+    {
+      "operating_year": 10,
+      "available_capacity_mwh": 373.77194292937287,
+      "simple_kw_equivalent": 93442.98573234322,
+      "merchant_revenue": 2803289.5719702966,
+      "ancillary_revenue": 1121315.8287881187,
+      "capacity_revenue": 4485263.315152475,
+      "total_revenue": 8409868.71591089
+    },
+    {
+      "operating_year": 11,
+      "available_capacity_mwh": 371.90308321472605,
+      "simple_kw_equivalent": 92975.77080368152,
+      "merchant_revenue": 2789273.1241104454,
+      "ancillary_revenue": 1115709.2496441782,
+      "capacity_revenue": 4462836.998576713,
+      "total_revenue": 8367819.372331336
+    },
+    {
+      "operating_year": 12,
+      "available_capacity_mwh": 370.0435677986524,
+      "simple_kw_equivalent": 92510.8919496631,
+      "merchant_revenue": 2775326.758489893,
+      "ancillary_revenue": 1110130.7033959571,
+      "capacity_revenue": 4440522.8135838285,
+      "total_revenue": 8325980.275469678
+    },
+    {
+      "operating_year": 13,
+      "available_capacity_mwh": 368.1933499596592,
+      "simple_kw_equivalent": 92048.3374899148,
+      "merchant_revenue": 2761450.124697444,
+      "ancillary_revenue": 1104580.0498789777,
+      "capacity_revenue": 4418320.199515911,
+      "total_revenue": 8284350.374092333
+    },
+    {
+      "operating_year": 14,
+      "available_capacity_mwh": 366.3523832098609,
+      "simple_kw_equivalent": 91588.09580246522,
+      "merchant_revenue": 2747642.8740739566,
+      "ancillary_revenue": 1099057.1496295827,
+      "capacity_revenue": 4396228.598518331,
+      "total_revenue": 8242928.62222187
+    },
+    {
+      "operating_year": 15,
+      "available_capacity_mwh": 364.5206212938116,
+      "simple_kw_equivalent": 91130.1553234529,
+      "merchant_revenue": 2733904.659703587,
+      "ancillary_revenue": 1093561.8638814348,
+      "capacity_revenue": 4374247.455525739,
+      "total_revenue": 8201713.979110761
+    },
+    {
+      "operating_year": 16,
+      "available_capacity_mwh": 362.6980181873425,
+      "simple_kw_equivalent": 90674.50454683563,
+      "merchant_revenue": 2720235.1364050684,
+      "ancillary_revenue": 1088094.0545620276,
+      "capacity_revenue": 4352376.21824811,
+      "total_revenue": 8160705.409215206
+    },
+    {
+      "operating_year": 17,
+      "available_capacity_mwh": 360.88452809640586,
+      "simple_kw_equivalent": 90221.13202410146,
+      "merchant_revenue": 2706633.960723044,
+      "ancillary_revenue": 1082653.5842892176,
+      "capacity_revenue": 4330614.33715687,
+      "total_revenue": 8119901.882169132
+    },
+    {
+      "operating_year": 18,
+      "available_capacity_mwh": 359.0801054559238,
+      "simple_kw_equivalent": 89770.02636398094,
+      "merchant_revenue": 2693100.790919428,
+      "ancillary_revenue": 1077240.3163677712,
+      "capacity_revenue": 4308961.265471085,
+      "total_revenue": 8079302.372758284
+    },
+    {
+      "operating_year": 19,
+      "available_capacity_mwh": 357.28470492864415,
+      "simple_kw_equivalent": 89321.17623216103,
+      "merchant_revenue": 2679635.286964831,
+      "ancillary_revenue": 1071854.1147859325,
+      "capacity_revenue": 4287416.45914373,
+      "total_revenue": 8038905.860894494
+    },
+    {
+      "operating_year": 20,
+      "available_capacity_mwh": 355.4982814040009,
+      "simple_kw_equivalent": 88874.57035100023,
+      "merchant_revenue": 2666237.110530007,
+      "ancillary_revenue": 1066494.8442120028,
+      "capacity_revenue": 4265979.376848011,
+      "total_revenue": 7998711.331590021
+    }
+  ],
+  "annual_costs": [
+    {
+      "operating_year": 1,
+      "annual_opex": 2000000.0,
+      "annual_post_cod_capex": 250000.0,
+      "total_cost": 2250000.0
+    },
+    {
+      "operating_year": 2,
+      "annual_opex": 2000000.0,
+      "annual_post_cod_capex": 250000.0,
+      "total_cost": 2250000.0
+    },
+    {
+      "operating_year": 3,
+      "annual_opex": 2000000.0,
+      "annual_post_cod_capex": 250000.0,
+      "total_cost": 2250000.0
+    },
+    {
+      "operating_year": 4,
+      "annual_opex": 2000000.0,
+      "annual_post_cod_capex": 250000.0,
+      "total_cost": 2250000.0
+    },
+    {
+      "operating_year": 5,
+      "annual_opex": 2000000.0,
+      "annual_post_cod_capex": 250000.0,
+      "total_cost": 2250000.0
+    },
+    {
+      "operating_year": 6,
+      "annual_opex": 2000000.0,
+      "annual_post_cod_capex": 250000.0,
+      "total_cost": 2250000.0
+    },
+    {
+      "operating_year": 7,
+      "annual_opex": 2000000.0,
+      "annual_post_cod_capex": 250000.0,
+      "total_cost": 2250000.0
+    },
+    {
+      "operating_year": 8,
+      "annual_opex": 2000000.0,
+      "annual_post_cod_capex": 250000.0,
+      "total_cost": 2250000.0
+    },
+    {
+      "operating_year": 9,
+      "annual_opex": 2000000.0,
+      "annual_post_cod_capex": 250000.0,
+      "total_cost": 2250000.0
+    },
+    {
+      "operating_year": 10,
+      "annual_opex": 2000000.0,
+      "annual_post_cod_capex": 250000.0,
+      "total_cost": 2250000.0
+    },
+    {
+      "operating_year": 11,
+      "annual_opex": 2000000.0,
+      "annual_post_cod_capex": 250000.0,
+      "total_cost": 2250000.0
+    },
+    {
+      "operating_year": 12,
+      "annual_opex": 2000000.0,
+      "annual_post_cod_capex": 250000.0,
+      "total_cost": 2250000.0
+    },
+    {
+      "operating_year": 13,
+      "annual_opex": 2000000.0,
+      "annual_post_cod_capex": 250000.0,
+      "total_cost": 2250000.0
+    },
+    {
+      "operating_year": 14,
+      "annual_opex": 2000000.0,
+      "annual_post_cod_capex": 250000.0,
+      "total_cost": 2250000.0
+    },
+    {
+      "operating_year": 15,
+      "annual_opex": 2000000.0,
+      "annual_post_cod_capex": 250000.0,
+      "total_cost": 2250000.0
+    },
+    {
+      "operating_year": 16,
+      "annual_opex": 2000000.0,
+      "annual_post_cod_capex": 250000.0,
+      "total_cost": 2250000.0
+    },
+    {
+      "operating_year": 17,
+      "annual_opex": 2000000.0,
+      "annual_post_cod_capex": 250000.0,
+      "total_cost": 2250000.0
+    },
+    {
+      "operating_year": 18,
+      "annual_opex": 2000000.0,
+      "annual_post_cod_capex": 250000.0,
+      "total_cost": 2250000.0
+    },
+    {
+      "operating_year": 19,
+      "annual_opex": 2000000.0,
+      "annual_post_cod_capex": 250000.0,
+      "total_cost": 2250000.0
+    },
+    {
+      "operating_year": 20,
+      "annual_opex": 2000000.0,
+      "annual_post_cod_capex": 250000.0,
+      "total_cost": 2250000.0
+    }
+  ],
+  "cash_flows": [
+    {
+      "year_index": 0,
+      "operating_year": null,
+      "revenue": 0.0,
+      "cost": 0.0,
+      "ebitda": 0.0,
+      "pre_tax_cash_flow": -55000000.0
+    },
+    {
+      "year_index": 1,
+      "operating_year": 1,
+      "revenue": 8797950.0,
+      "cost": 2250000.0,
+      "ebitda": 6547950.0,
+      "pre_tax_cash_flow": 6547950.0
+    },
+    {
+      "year_index": 2,
+      "operating_year": 2,
+      "revenue": 8753960.25,
+      "cost": 2250000.0,
+      "ebitda": 6503960.25,
+      "pre_tax_cash_flow": 6503960.25
+    },
+    {
+      "year_index": 3,
+      "operating_year": 3,
+      "revenue": 8710190.44875,
+      "cost": 2250000.0,
+      "ebitda": 6460190.44875,
+      "pre_tax_cash_flow": 6460190.44875
+    },
+    {
+      "year_index": 4,
+      "operating_year": 4,
+      "revenue": 8666639.49650625,
+      "cost": 2250000.0,
+      "ebitda": 6416639.4965062495,
+      "pre_tax_cash_flow": 6416639.4965062495
+    },
+    {
+      "year_index": 5,
+      "operating_year": 5,
+      "revenue": 8623306.299023718,
+      "cost": 2250000.0,
+      "ebitda": 6373306.299023718,
+      "pre_tax_cash_flow": 6373306.299023718
+    },
+    {
+      "year_index": 6,
+      "operating_year": 6,
+      "revenue": 8580189.767528597,
+      "cost": 2250000.0,
+      "ebitda": 6330189.767528597,
+      "pre_tax_cash_flow": 6330189.767528597
+    },
+    {
+      "year_index": 7,
+      "operating_year": 7,
+      "revenue": 8537288.818690956,
+      "cost": 2250000.0,
+      "ebitda": 6287288.818690956,
+      "pre_tax_cash_flow": 6287288.818690956
+    },
+    {
+      "year_index": 8,
+      "operating_year": 8,
+      "revenue": 8494602.374597501,
+      "cost": 2250000.0,
+      "ebitda": 6244602.374597501,
+      "pre_tax_cash_flow": 6244602.374597501
+    },
+    {
+      "year_index": 9,
+      "operating_year": 9,
+      "revenue": 8452129.362724513,
+      "cost": 2250000.0,
+      "ebitda": 6202129.362724513,
+      "pre_tax_cash_flow": 6202129.362724513
+    },
+    {
+      "year_index": 10,
+      "operating_year": 10,
+      "revenue": 8409868.71591089,
+      "cost": 2250000.0,
+      "ebitda": 6159868.715910889,
+      "pre_tax_cash_flow": 6159868.715910889
+    },
+    {
+      "year_index": 11,
+      "operating_year": 11,
+      "revenue": 8367819.372331336,
+      "cost": 2250000.0,
+      "ebitda": 6117819.372331336,
+      "pre_tax_cash_flow": 6117819.372331336
+    },
+    {
+      "year_index": 12,
+      "operating_year": 12,
+      "revenue": 8325980.275469678,
+      "cost": 2250000.0,
+      "ebitda": 6075980.275469678,
+      "pre_tax_cash_flow": 6075980.275469678
+    },
+    {
+      "year_index": 13,
+      "operating_year": 13,
+      "revenue": 8284350.374092333,
+      "cost": 2250000.0,
+      "ebitda": 6034350.374092333,
+      "pre_tax_cash_flow": 6034350.374092333
+    },
+    {
+      "year_index": 14,
+      "operating_year": 14,
+      "revenue": 8242928.62222187,
+      "cost": 2250000.0,
+      "ebitda": 5992928.62222187,
+      "pre_tax_cash_flow": 5992928.62222187
+    },
+    {
+      "year_index": 15,
+      "operating_year": 15,
+      "revenue": 8201713.979110761,
+      "cost": 2250000.0,
+      "ebitda": 5951713.979110761,
+      "pre_tax_cash_flow": 5951713.979110761
+    },
+    {
+      "year_index": 16,
+      "operating_year": 16,
+      "revenue": 8160705.409215206,
+      "cost": 2250000.0,
+      "ebitda": 5910705.409215206,
+      "pre_tax_cash_flow": 5910705.409215206
+    },
+    {
+      "year_index": 17,
+      "operating_year": 17,
+      "revenue": 8119901.882169132,
+      "cost": 2250000.0,
+      "ebitda": 5869901.882169132,
+      "pre_tax_cash_flow": 5869901.882169132
+    },
+    {
+      "year_index": 18,
+      "operating_year": 18,
+      "revenue": 8079302.372758284,
+      "cost": 2250000.0,
+      "ebitda": 5829302.372758284,
+      "pre_tax_cash_flow": 5829302.372758284
+    },
+    {
+      "year_index": 19,
+      "operating_year": 19,
+      "revenue": 8038905.860894494,
+      "cost": 2250000.0,
+      "ebitda": 5788905.860894494,
+      "pre_tax_cash_flow": 5788905.860894494
+    },
+    {
+      "year_index": 20,
+      "operating_year": 20,
+      "revenue": 7998711.331590021,
+      "cost": 2250000.0,
+      "ebitda": 5748711.331590021,
+      "pre_tax_cash_flow": 5748711.331590021
+    }
+  ],
+  "summary": {
+    "total_revenue": 167846445.01358554,
+    "total_cost": 45000000.0,
+    "total_ebitda": 122846445.01358554,
+    "project_irr": 0.09551570774824479
+  }
+}

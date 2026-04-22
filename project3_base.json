@@ -1,0 +1,16 @@
+{
+  "operating_years": 20,
+  "project_name": "Longfellow",
+  "cod_date": "2026-09-01",
+  "availability": 0.98,
+  "initial_capacity_mwh": 400,
+  "annual_degradation_rate": 0.005,
+  "revenue_swap_price": 55.0,
+  "merchant_arbitrage_price_per_kw_month": 2.5,
+  "ancillary_price_per_kw_month": 1.0,
+  "capacity_price_per_kw_month": 4.0,
+  "annual_opex": 2000000,
+  "annual_post_cod_capex": 250000,
+  "initial_project_cost": 55000000
+}
+
